@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Moon Is Late: a free one-button browser game</title>
+<meta name="description" content="The moon fell asleep in a rice field. Tow it home behind your scooter in a free one-button game for phones and computers. Three minutes, nothing to install.">
+<link rel="canonical" href="https://the-moon-is-late.apoorvdarshan.com/">
+<meta name="theme-color" content="#df6ab5">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Moon Is Late">
+<meta property="og:title" content="The Moon Is Late: tow the sleeping moon home">
+<meta property="og:description" content="A free one-button game about a girl, a scooter and a moon that overslept. Play it in your browser.">
+<meta property="og:url" content="https://the-moon-is-late.apoorvdarshan.com/">
+<meta property="og:image" content="https://the-moon-is-late.apoorvdarshan.com/art/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Title screen of The Moon Is Late: a girl on a teal scooter, roped to a sleeping moon in a rice field at sunset.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@apoorvdarshan">
+<link rel="icon" href="/art/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/art/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/art/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "The Moon Is Late",
+  "url": "https://the-moon-is-late.apoorvdarshan.com/",
+  "description": "A one-button browser game. Tow the sleeping moon home behind a scooter, past power lines, rooftops and storm clouds, without waking it.",
+  "image": "https://the-moon-is-late.apoorvdarshan.com/art/share.jpg",
+  "genre": ["Casual game", "Arcade game"],
+  "gamePlatform": "Web browser",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "playMode": "SinglePlayer",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "datePublished": "2026-12-23",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Person", "name": "Apoorv Darshan", "url": "https://apoorvdarshan.com" },
+  "sameAs": ["https://rive.app/realm/posts/the-moon-is-late-uplfz6", "https://apoorvdarshan.com/projects/the-moon-is-late"],
+  "isBasedOn": { "@type": "Movie", "name": "The Moon Is Late", "url": "https://compilm.com/films/moon/" }
+}
+</script>
+</head>
+<body>
+
+<div id="stage">
+  <canvas id="game" tabindex="0" role="application" aria-label="The Moon Is Late, a one-button game. Hold the space bar or press and hold to ride faster. Let go to slow down."></canvas>
+  <div id="loading">
+    <p id="loading-text" role="status">Fetching the scooter</p>
+    <div class="track"><span id="done"><img src="/art/rider.svg" alt="" width="115" height="105"></span></div>
+    <noscript><p>The game needs JavaScript to run.</p></noscript>
+  </div>
+</div>
+
+<nav id="road" aria-label="The game elsewhere">
+  <a class="pill teal" href="https://rive.app/realm/posts/the-moon-is-late-uplfz6">
+    <svg viewBox="0 0 22.507 20" width="20" height="18" aria-hidden="true"><path fill="currentColor" d="M20.573.533C19.973.187 19.333 0 18.627 0H0v3.667h18.453c.2 0 .374.173.374.373v3.813c0 .2-.174.374-.374.374H6.907v3.733h4.04L17.68 20h4.827l-6.747-8.053h2.853c.707 0 1.347-.174 1.947-.52.587-.347 1.067-.814 1.413-1.4.347-.6.534-1.24.534-1.947v-4.2c0-.707-.174-1.347-.534-1.933-.346-.587-.826-1.054-1.413-1.4z"/></svg>
+    Play on Rive Realm</a>
+  <a class="pill cream" href="https://compilm.com/films/moon/" aria-label="Watch the film"><span class="wide">Watch the film</span><span class="slim">The film</span></a>
+  <span class="gap"></span>
+  <button class="pill cream" id="full" type="button" hidden>Full screen</button>
+  <a class="pill cream more" href="#about" aria-label="How to play">
+    <span>How to play</span>
+    <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</nav>
+
+<main id="about">
+  <header class="intro">
+    <h1>The Moon Is Late</h1>
+    <p>The moon fell asleep in a rice field, and the night sky is waiting for it. Tie it to your scooter and tow it home. One ride takes about three minutes.</p>
+  </header>
+
+  <section aria-labelledby="how">
+    <h2 id="how">One button is all you need</h2>
+    <ol class="steps">
+      <li>
+        <img src="/art/field.webp" alt="The scooter tows the sleeping moon through rice fields at sunset, past a heron and a row of stars." width="1280" height="720" loading="lazy">
+        <h3>Hold to go faster</h3>
+        <p>The rope pulls tight and the moon floats up. Press and hold anywhere on the game, or use the space bar.</p>
+      </li>
+      <li>
+        <img src="/art/village.webp" alt="The moon slips behind a washing line in the village, above the noodle shop." width="1280" height="720" loading="lazy">
+        <h3>Let go to slow down</h3>
+        <p>The moon sinks. That’s how you duck under wires and reach the low stars. There are 263 to catch.</p>
+      </li>
+      <li>
+        <img src="/art/awake.webp" alt="The moon glares, wide awake. A sign says: Too early! Shh. Let it fall asleep again." width="1280" height="720" loading="lazy">
+        <h3>Don’t wake it</h3>
+        <p>Rooftops, wires and grumpy clouds bump the moon. Too many bumps and it wakes up too early.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="friends">
+    <h2 id="friends">Four friends want a lift</h2>
+    <ul class="friends">
+      <li><img src="/art/badge-frog.svg" alt="" width="104" height="104"><h3>The frog</h3><p>In the rice field</p></li>
+      <li><img src="/art/badge-cat.svg" alt="" width="104" height="104"><h3>The cat</h3><p>On a village roof</p></li>
+      <li><img src="/art/badge-cap.svg" alt="" width="104" height="104"><h3>The nightcap</h3><p>On a washing line</p></li>
+      <li><img src="/art/badge-fly.svg" alt="" width="104" height="104"><h3>The fireflies</h3><p>Up on the hill</p></li>
+    </ul>
+  </section>
+
+  <section class="film" aria-labelledby="film">
+    <a href="https://compilm.com/films/moon/"><img src="/art/film.webp" alt="The film’s cover: a girl on a teal scooter tows the sleeping moon up a hill at dusk. The moon wears a striped nightcap with a cat on top." width="1280" height="720" loading="lazy"></a>
+    <div>
+      <h2 id="film">It was a film first</h2>
+      <p>The game comes from a 52-second animated short with no dialogue. The moon oversleeps, and a girl goes to fetch it.</p>
+      <a class="pill cream" href="https://compilm.com/films/moon/">Watch the film</a>
+    </div>
+  </section>
+
+  <section aria-labelledby="questions">
+    <h2 id="questions">Questions</h2>
+    <div class="answers">
+      <div>
+        <h3>Can I play it on my phone?</h3>
+        <p>Yes, right here, upright or sideways. The game is also on Rive Realm, but for now Realm opens the phone keyboard when you tap, so this page is the better one for phones.</p>
+      </div>
+      <div>
+        <h3>Is it free?</h3>
+        <p>Yes. There are no ads, there’s no sign-up, and there’s nothing to install.</p>
+      </div>
+      <div>
+        <h3>What are the controls?</h3>
+        <p>Hold and let go. A finger, a mouse, the space bar, Enter, the up or right arrow and a game controller all work.</p>
+      </div>
+      <div>
+        <h3>How was it made?</h3>
+        <p>I directed it, and Claude built it with the Rive CLI. The whole game is one Rive file: the drawings, the animation, the sound, and the scripts that move the rope and the moon.</p>
+      </div>
+    </div>
+    <p class="again"><a class="pill teal" href="#stage" id="back">Back to the game</a>
+      <a class="pill cream" href="https://rive.app/realm/posts/the-moon-is-late-uplfz6">Play on Rive Realm</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>Directed by <a href="https://apoorvdarshan.com">Apoorv Darshan</a>. Built with Claude and <a href="https://rive.app">Rive</a>. A <a href="https://compilm.com">Compilm</a> game.</p>
+  <p id="visits" hidden></p>
+</footer>
+
+<script src="/play/rive.js" defer></script>
+<script src="/play/player.js" defer></script>
+</body>
+</html>

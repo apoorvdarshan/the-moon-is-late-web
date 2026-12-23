@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 420">
+<defs>
+<linearGradient id="teal" gradientUnits="userSpaceOnUse" x1="-90" y1="-90" x2="60" y2="20"><stop offset="0" stop-color="#37BDB9"/><stop offset="1" stop-color="#138A98"/></linearGradient>
+<linearGradient id="cream" gradientUnits="userSpaceOnUse" x1="-30" y1="-30" x2="30" y2="30"><stop offset="0" stop-color="#FFF7E8"/><stop offset="1" stop-color="#F2D3C2"/></linearGradient>
+<radialGradient id="helm" gradientUnits="userSpaceOnUse" cx="-18" cy="-28" r="96"><stop offset="0" stop-color="#F8685A"/><stop offset="0.55" stop-color="#E03A3E"/><stop offset="1" stop-color="#AE2348"/></radialGradient>
+<radialGradient id="beam" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="150"><stop offset="0" stop-color="#FFF3B0" stop-opacity="0.9"/><stop offset="0.35" stop-color="#FFE88A" stop-opacity="0.35"/><stop offset="1" stop-color="#FFE27A" stop-opacity="0"/></radialGradient>
+<linearGradient id="skinf" gradientUnits="userSpaceOnUse" x1="-20" y1="-30" x2="30" y2="40"><stop offset="0" stop-color="#FFE8D2"/><stop offset="1" stop-color="#FFC9A8"/></linearGradient>
+<linearGradient id="glass" gradientUnits="userSpaceOnUse" x1="-10" y1="-10" x2="12" y2="12"><stop offset="0" stop-color="#BDF1FF"/><stop offset="1" stop-color="#3FA3E8"/></linearGradient>
+</defs>
+<g id="Rig" transform="translate(200 400)">
+ <g id="Body" transform="translate(0 -34)">
+  <g id="ArmFar" transform="translate(16 -112)"><path id="ArmFarO" d="M0 0C14 16 34 20 54 10" fill="none" stroke="#4A2352" stroke-width="24" stroke-linecap="round"/><path id="ArmFarC" d="M0 0C14 16 34 20 54 10" fill="none" stroke="#C9752F" stroke-width="17" stroke-linecap="round"/></g>
+  <g id="LegFar" transform="translate(12 -62)"><path d="M0 0C18 -4 30 4 32 22L34 40" fill="none" stroke="#4A2352" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0C18 -4 30 4 32 22L34 40" fill="none" stroke="#EDB397" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></g>
+ </g>
+ <g id="WheelB" transform="translate(-88 -36)"><circle r="36" fill="#2B2140" stroke="#4A2352" stroke-width="4"/><circle r="23" fill="url(#cream)" stroke="#4A2352" stroke-width="3"/><path d="M-4 -20L4 -20L5 -6L18 -11L20 -3L7 3L15 15L8 19L0 8L-9 19L-15 14L-7 3L-20 -3L-18 -10L-5 -6Z" fill="#1FA3A6" stroke="#4A2352" stroke-width="2.5" stroke-linejoin="round"/><circle r="6.5" fill="#E2453C" stroke="#4A2352" stroke-width="2.5"/></g>
+ <g id="Front" transform="translate(92 -36)">
+  <path id="Fork" d="M0 0L-26 -72" fill="none" stroke="#4A2352" stroke-width="15" stroke-linecap="round"/><path id="ForkC" d="M0 0L-26 -72" fill="none" stroke="#C9C4EA" stroke-width="8" stroke-linecap="round"/>
+  <g id="WheelF"><circle r="36" fill="#2B2140" stroke="#4A2352" stroke-width="4"/><circle r="23" fill="url(#cream)" stroke="#4A2352" stroke-width="3"/><path d="M-4 -20L4 -20L5 -6L18 -11L20 -3L7 3L15 15L8 19L0 8L-9 19L-15 14L-7 3L-20 -3L-18 -10L-5 -6Z" fill="#1FA3A6" stroke="#4A2352" stroke-width="2.5" stroke-linejoin="round"/><circle r="6.5" fill="#E2453C" stroke="#4A2352" stroke-width="2.5"/></g>
+  <path id="Fender" d="M-46 -8C-46 -40 -18 -56 8 -50C32 -45 46 -26 45 -6C40 -8 36 -12 34 -16C26 -34 8 -40 -8 -34C-20 -29 -28 -18 -30 -4C-36 -2 -42 -4 -46 -8Z" fill="url(#cream)" stroke="#4A2352" stroke-width="4" stroke-linejoin="round"/>
+  <path id="FenderShade" d="M20 -40C32 -34 40 -22 42 -10C38 -12 36 -14 34 -18C31 -26 26 -32 18 -35Z" fill="#E0B4B4"/>
+ </g>
+ <g id="Chassis" transform="translate(0 -34)">
+  <path id="Exhaust" d="M-128 6L-60 12L-40 4" fill="none" stroke="#4A2352" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><path id="ExhaustC" d="M-128 6L-60 12L-40 4" fill="none" stroke="#C9C4EA" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path id="ExhaustL" d="M-126 3L-64 9" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <path id="Shell" d="M-138 -52C-140 -66 -128 -76 -108 -76L-26 -74C-8 -72 0 -58 0 -40C0 -30 -2 -22 -4 -16L40 -16C50 -18 54 -26 54 -36C54 -60 48 -84 38 -104C34 -112 40 -120 50 -118C62 -116 68 -106 72 -92C80 -64 82 -34 72 -12C66 0 54 6 40 6L-24 6C-34 6 -40 0 -44 -8C-56 -32 -84 -40 -112 -34C-126 -32 -136 -40 -138 -52Z" fill="url(#teal)" stroke="#4A2352" stroke-width="5" stroke-linejoin="round"/>
+  <path id="ShellShade" d="M-134 -50C-126 -44 -112 -46 -96 -48C-66 -50 -44 -34 -36 -14C-32 -2 -26 0 -16 0L40 0C54 0 64 -8 70 -22C70 -12 62 4 40 4L-24 4C-34 4 -39 -1 -43 -9C-55 -33 -84 -42 -112 -36C-124 -34 -132 -40 -134 -50Z" fill="#0F6C80" fill-opacity="0.55"/>
+  <path id="ShellLight" d="M-128 -62C-122 -70 -112 -70 -100 -70L-36 -68" fill="none" stroke="#A8F0E6" stroke-width="5" stroke-linecap="round"/><path id="ShellLight2" d="M52 -110C60 -100 66 -78 67 -56" fill="none" stroke="#A8F0E6" stroke-width="4" stroke-linecap="round"/>
+  <path id="Badge" d="M-108 -52C-108 -62 -94 -66 -74 -64C-52 -62 -38 -52 -38 -42C-38 -32 -52 -32 -66 -36C-84 -42 -108 -42 -108 -52Z" fill="url(#cream)" stroke="#4A2352" stroke-width="3"/><path id="Crescent" d="M-62 -58C-70 -56 -73 -46 -66 -41C-60 -37 -53 -40 -51 -45C-56 -43 -62 -45 -63 -50C-64 -54 -63 -57 -62 -58Z" fill="#F2A33A"/>
+  <path id="Mat" d="M2 -20L38 -20" fill="none" stroke="#4A2352" stroke-width="6" stroke-linecap="round"/>
+  <path id="LegShield" d="M56 -34C60 -58 56 -84 46 -106" fill="none" stroke="#FFF1DA" stroke-width="5" stroke-linecap="round"/>
+  <path id="Seat" d="M-122 -76C-126 -88 -112 -94 -92 -92L-34 -88C-20 -88 -12 -82 -14 -74C-40 -70 -96 -70 -122 -76Z" fill="#D9643A" stroke="#4A2352" stroke-width="4" stroke-linejoin="round"/><path id="SeatLight" d="M-112 -86C-94 -88 -60 -86 -32 -83" fill="none" stroke="#F7A36B" stroke-width="4" stroke-linecap="round"/>
+  <g id="Tail" transform="translate(-138 -56)"><ellipse rx="7" ry="10" fill="#FF6A5A" stroke="#4A2352" stroke-width="3.5"/></g>
+  <g id="Crate" transform="translate(-128 -88)">
+   <path id="CrateBox" d="M-36 0L-38 -40L30 -42L30 0Z" fill="#B8713F" stroke="#4A2352" stroke-width="4" stroke-linejoin="round"/><path id="CrateIn" d="M-32 -34L25 -36L25 -28L-32 -26ZM-32 -20L25 -21L25 -12L-31 -11Z" fill="#7E4440"/><path id="CratePost" d="M-31 -2L-33 -38M24 -2L24 -40" fill="none" stroke="#D99A5E" stroke-width="7" stroke-linecap="round"/>
+   <path id="Coil" d="M-24 -42C-26 -54 -8 -58 0 -56C14 -56 22 -50 18 -42Z" fill="#E8BE86" stroke="#4A2352" stroke-width="3.5" stroke-linejoin="round"/><path id="CoilL" d="M-18 -46C-8 -52 6 -52 14 -46" fill="none" stroke="#A9713F" stroke-width="3" stroke-linecap="round"/>
+   <path id="Strap" d="M-4 -58C2 -40 -2 -20 0 -2" fill="none" stroke="#E2453C" stroke-width="6" stroke-linecap="round"/>
+   <circle id="Hook" cx="-40" cy="-12" r="8" fill="#C9C4EA" stroke="#4A2352" stroke-width="3.5"/>
+  </g>
+ </g>
+ <g id="Girl" transform="translate(-34 -112)">
+  <g id="Leg" transform="translate(4 4)"><path id="LegO" d="M0 0C24 -8 44 -2 46 20L46 38" fill="none" stroke="#4A2352" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/><path id="LegC" d="M0 0C24 -8 44 -2 46 20L46 38" fill="none" stroke="#FFD2B2" stroke-width="16.500" stroke-linecap="round" stroke-linejoin="round"/>
+   <path id="Sock" d="M37 36L55 36L55 46L37 46Z" fill="#FFFFFF" stroke="#4A2352" stroke-width="3.5" stroke-linejoin="round"/>
+   <path id="Shoe" d="M34 46C34 42 56 42 57 46C60 50 78 50 80 60C80 66 78 68 74 68L38 68C34 68 32 64 32 58Z" fill="#C9303C" stroke="#4A2352" stroke-width="4" stroke-linejoin="round"/><path id="Sole" d="M34 66L78 66" fill="none" stroke="#FFF1DA" stroke-width="5" stroke-linecap="round"/></g>
+  <g id="Torso">
+   <path id="Shorts" d="M-24 -10C-26 6 -20 16 -4 17C14 18 32 12 36 0C36 -10 24 -16 10 -16Z" fill="#3F6FD8" stroke="#4A2352" stroke-width="4" stroke-linejoin="round"/>
+   <path id="Jacket" d="M-26 -4C-32 -34 -22 -62 4 -64C28 -64 38 -44 36 -20C36 -10 34 -4 30 0C10 6 -12 4 -26 -4Z" fill="#F2A33A" stroke="#4A2352" stroke-width="4" stroke-linejoin="round"/><path id="JacketShade" d="M30 -2C10 4 -12 2 -24 -5C-26 -14 -26 -20 -25 -26C-14 -10 12 -6 34 -16C34 -8 32 -4 30 -2Z" fill="#C9752F" fill-opacity="0.8"/><path id="JacketLine" d="M16 -58C22 -42 24 -22 22 -4" fill="none" stroke="#FFD37A" stroke-width="3.5" stroke-linecap="round"/>
+   <path id="Scarf" d="M-18 -60C-8 -50 18 -50 28 -60C30 -52 26 -44 6 -44C-12 -44 -20 -52 -18 -60Z" fill="#FFF1DA" stroke="#4A2352" stroke-width="3.5" stroke-linejoin="round"/>
+   <g id="Head" transform="translate(4 -62)">
+    <g id="HairBack" transform="translate(-20 -22)"><path d="M0 -10C-24 -4 -40 18 -36 44C-30 40 -26 40 -22 46C-16 38 -10 40 -4 46C2 36 10 34 22 34L30 -10Z" fill="#3B1F4C" stroke="#4A2352" stroke-width="4" stroke-linejoin="round"/></g>
+    <path id="Face" d="M-34 -38C-38 -8 -28 8 2 10C30 12 50 0 52 -22C53 -34 52 -42 48 -52L-20 -62Z" fill="url(#skinf)" stroke="#4A2352" stroke-width="4" stroke-linejoin="round"/>
+    <path id="FaceShade" d="M-30 -14C-26 2 -14 7 4 8C28 9 46 0 50 -20C42 -6 24 0 4 -2C-12 -4 -24 -8 -30 -14Z" fill="#F7A88F" fill-opacity="0.6"/>
+    <g id="CheekN" transform="translate(12 -10)"><ellipse rx="9" ry="6" fill="#FF8B8B" fill-opacity="0.75"/></g>
+    <g id="Eye" transform="translate(20 -24)"><ellipse id="EyeBall" rx="6.500" ry="9.500" fill="#2A1238"/><circle id="EyeHi" cx="-2" cy="-4" r="2.600" fill="#FFFFFF"/><circle cx="2" cy="4" r="1.400" fill="#FFFFFF"/></g>
+    <g id="EyeF" transform="translate(43 -25)"><ellipse rx="5" ry="8.500" fill="#2A1238"/><circle cx="-1.500" cy="-3.500" r="2.200" fill="#FFFFFF"/></g>
+    <g id="Brow" transform="translate(21 -39)"><path d="M-8 1C-3 -4 4 -4 9 0" fill="none" stroke="#3B1F4C" stroke-width="4" stroke-linecap="round"/></g>
+    <g id="Nose" transform="translate(34 -15)"><ellipse rx="3.200" ry="2.200" fill="#F0796E"/></g>
+    <g id="Mouth" transform="translate(33 -5)"><path d="M-5 -1C-2 2 3 2 6 -1" fill="none" stroke="#7B2B4B" stroke-width="3.500" stroke-linecap="round"/></g>
+    <g id="MouthO" transform="translate(33 -4)"><path d="M-7 -4C-3 -2 4 -2 8 -4C8 4 4 7 0 7C-4 7 -7 3 -7 -4Z" fill="#7E1F4B" stroke="#4A2352" stroke-width="2.500" stroke-linejoin="round"/></g>
+    <path id="Fringe" d="M-30 -30C-30 -46 -10 -60 18 -60C36 -60 48 -56 50 -46C44 -46 40 -40 38 -34C34 -42 28 -44 24 -44C22 -36 16 -30 8 -28C8 -36 4 -40 0 -42C-6 -30 -18 -20 -28 -4C-32 -12 -32 -20 -30 -30Z" fill="#3B1F4C" stroke="#4A2352" stroke-width="3" stroke-linejoin="round"/>
+    <path id="Helmet" d="M-44 -30C-58 -74 -30 -112 12 -110C48 -108 66 -80 58 -50C50 -58 30 -60 10 -58C-12 -56 -28 -46 -34 -28C-38 -24 -43 -26 -44 -30Z" fill="url(#helm)" stroke="#4A2352" stroke-width="4.500" stroke-linejoin="round"/>
+    <path id="Stripe" d="M-49 -56C-42 -90 -14 -110 16 -110L26 -108C-4 -104 -30 -84 -40 -52ZM-38 -46C-26 -82 4 -100 34 -105L42 -101C12 -94 -14 -76 -28 -44Z" fill="#FFF1EE"/>
+    <path id="HelmShade" d="M56 -54C48 -60 30 -62 10 -60C-14 -58 -30 -48 -36 -30C-40 -28 -42 -30 -43 -33C-34 -58 -10 -70 14 -70C34 -70 50 -66 57 -58Z" fill="#8E1B45" fill-opacity="0.55"/>
+    <path id="HelmLight" d="M-40 -70C-34 -86 -20 -98 -4 -103" fill="none" stroke="#FFB4A2" stroke-width="5" stroke-linecap="round"/>
+    <path id="Strap2" d="M-36 -30C-34 -10 -24 4 -4 10" fill="none" stroke="#4A2352" stroke-width="4" stroke-linecap="round"/>
+    <g id="Goggles" transform="translate(30 -76)"><path d="M-74 14C-60 2 -30 -8 0 -8" fill="none" stroke="#3B1F4C" stroke-width="9" stroke-linecap="round"/><g id="LensF" transform="translate(20 2)"><ellipse rx="12" ry="14" fill="url(#glass)" stroke="#4A2352" stroke-width="5"/></g><g id="LensN" transform="translate(-4 -1)"><ellipse rx="16" ry="15" fill="#E9E6FF" stroke="#4A2352" stroke-width="4"/><ellipse rx="10.500" ry="10" fill="url(#glass)" stroke="#4A2352" stroke-width="2.500"/><path d="M-5 -4C-3 -7 1 -8 4 -7" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/></g></g>
+   </g>
+   <g id="Arm" transform="translate(-2 -44)"><path id="ArmO" d="M0 0C6 26 32 34 60 16" fill="none" stroke="#4A2352" stroke-width="27" stroke-linecap="round"/><path id="ArmC" d="M0 0C6 26 32 34 60 16" fill="none" stroke="#F2A33A" stroke-width="19" stroke-linecap="round"/><path id="ArmL" d="M-2 0C2 16 14 24 30 24" fill="none" stroke="#FFD37A" stroke-width="4" stroke-linecap="round"/><circle id="Hand" cx="66" cy="12" r="10" fill="#FFD2B2" stroke="#4A2352" stroke-width="4"/></g>
+  </g>
+ </g>
+ <g id="Bars" transform="translate(44 -150)">
+  <path id="Column" d="M8 30L-6 2" fill="none" stroke="#4A2352" stroke-width="14" stroke-linecap="round"/><path id="ColumnC" d="M8 30L-6 2" fill="none" stroke="#C9C4EA" stroke-width="7" stroke-linecap="round"/>
+  <path id="Cowl" d="M-14 8C-14 -10 2 -18 20 -14C36 -10 42 4 36 18C28 28 -10 26 -14 8Z" fill="url(#teal)" stroke="#4A2352" stroke-width="4.500" stroke-linejoin="round"/><path id="CowlL" d="M-6 0C-2 -8 8 -11 18 -9" fill="none" stroke="#A8F0E6" stroke-width="4" stroke-linecap="round"/>
+  <g id="Lamp" transform="translate(36 6)"><ellipse rx="9" ry="14" fill="#FFE98A" stroke="#4A2352" stroke-width="4"/><ellipse cx="-2" cy="-4" rx="3" ry="5" fill="#FFFFFF"/></g>
+  <path id="Grip" d="M-8 2L-22 0" fill="none" stroke="#2B2140" stroke-width="11" stroke-linecap="round"/>
+  <g id="Mirror" transform="translate(2 -14)"><path d="M0 0L-4 -26" fill="none" stroke="#4A2352" stroke-width="5" stroke-linecap="round"/><circle cx="-5" cy="-34" r="11" fill="#1FA3A6" stroke="#4A2352" stroke-width="4"/><circle cx="-7" cy="-35" r="5.500" fill="#BDF1FF"/></g>
+  <circle id="Blinker" cx="4" cy="24" r="6" fill="#FFB23E" stroke="#4A2352" stroke-width="3"/>
+ </g>
+ <g id="Beam" transform="translate(84 -144)"><circle r="150" fill="url(#beam)"/></g>
+</g>
+</svg>

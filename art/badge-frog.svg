@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" stroke-linecap="round" stroke-linejoin="round">
+<path id="Silhouette" transform="translate(39 55) scale(0.64)" d="M-48 3 C-50 -14 -44 -24 -37 -31 C-44 -53 -27 -66 -12 -62 C-3 -60 2 -54 4 -48 C8 -58 20 -65 33 -60 C49 -53 49 -35 42 -27 C50 -18 54 -6 52 8 C40 24 -34 24 -48 3 Z" fill="#4A2352" stroke="#4A2352" stroke-width="6"/>
+<g id="Color" transform="translate(40 42)">
+ <g id="Art" transform="translate(-1 13) scale(0.64)">
+  <path id="Head" d="M-48 3 C-50 -14 -44 -24 -37 -31 C-44 -53 -27 -66 -12 -62 C-3 -60 2 -54 4 -48 C8 -58 20 -65 33 -60 C49 -53 49 -35 42 -27 C50 -18 54 -6 52 8 C40 24 -34 24 -48 3 Z" fill="#7ED94B" stroke="#4A2352" stroke-width="6"/>
+  <path id="Shade" d="M41 -40 C42 -36 40 -31 36 -27 C45 -18 48 -8 46.500 5 C38 14 14 17 -8 16.500 C24 11 37 -8 41 -40 Z" fill="#35A868"/>
+  <path id="Whites" d="M-33 -42 A16.500 15 0 0 0 0 -42 Z M7 -42 A17 15 0 0 0 41 -40 Z" fill="#FFFDF2"/>
+  <path id="Iris" d="M-28 -42 A9 11 0 0 0 -10 -42 Z M12 -42 A9 11 0 0 0 30 -41 Z" fill="#2E1740"/>
+  <path id="Lids" d="M-34 -42 C-36 -62 2 -64 1 -41.500 Z M6 -42 C6 -62 44 -62 42 -39.500 Z" fill="#A9EA66"/>
+  <path id="LidLines" d="M-33 -42 L0 -41.500 M7 -42 L41 -39.500" fill="none" stroke="#4A2352" stroke-width="5.500"/>
+  <path id="Glints" d="M-24 -37 A3 3 0 1 0 -18 -37 A3 3 0 1 0 -24 -37 Z M16 -37 A3 3 0 1 0 22 -37 A3 3 0 1 0 16 -37 Z" fill="#FFFFFF"/>
+  <path id="Cheeks" d="M-42 -10 A7 5.500 0 1 0 -28 -10 A7 5.500 0 1 0 -42 -10 Z M27 -9 A8 5.500 0 1 0 43 -9 A8 5.500 0 1 0 27 -9 Z" fill="#FF9E8A"/>
+  <path id="Mouth" d="M-26 0 C-10 9 16 9 33 -3" fill="none" stroke="#4A2352" stroke-width="6"/>
+  <path id="Nostrils" d="M-8 -17 L-7.500 -16.500 M5 -16 L5.500 -15.500" fill="none" stroke="#4A2352" stroke-width="4.500"/>
+ </g>
+</g>
+</svg>

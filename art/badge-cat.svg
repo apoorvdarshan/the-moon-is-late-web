@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" stroke-linecap="round" stroke-linejoin="round">
+<path id="Silhouette" transform="translate(40 47) scale(0.62)" d="M-26 -36 C-12 -41 12 -41 26 -36 C42 -29 49 -10 47 4 L54 9 L46 13 L49 21 L39 21 C28 32 -28 32 -39 21 L-49 21 L-46 13 L-54 9 L-47 4 C-49 -10 -42 -29 -26 -36 Z M-43 -14 C-47 -32 -46 -50 -41 -57 C-32 -56 -18 -44 -10 -32 Z M10 -32 C18 -44 32 -56 41 -57 C46 -50 47 -32 43 -14 Z" fill="#4A2352" stroke="#4A2352" stroke-width="6"/>
+<g id="Color" transform="translate(40 42)">
+ <g id="Art" transform="translate(0 5) scale(0.62)">
+  <path id="Ears" d="M-43 -14 C-47 -32 -46 -50 -41 -57 C-32 -56 -18 -44 -10 -32 Z M43 -14 C47 -32 46 -50 41 -57 C32 -56 18 -44 10 -32 Z" fill="#F59A3C" stroke="#4A2352" stroke-width="6"/>
+  <path id="EarsIn" d="M-38 -22 C-40 -34 -39 -42 -37 -47 C-31 -44 -23 -37 -19 -31 Z M38 -22 C40 -34 39 -42 37 -47 C31 -44 23 -37 19 -31 Z" fill="#F78FB3"/>
+  <path id="Head" d="M-26 -36 C-12 -41 12 -41 26 -36 C42 -29 49 -10 47 4 L54 9 L46 13 L49 21 L39 21 C28 32 -28 32 -39 21 L-49 21 L-46 13 L-54 9 L-47 4 C-49 -10 -42 -29 -26 -36 Z" fill="#F59A3C" stroke="#4A2352" stroke-width="6"/>
+  <path id="Shade" d="M37 -25 C44 -15 45 -4 43 5 L46 9 L42 12 L43 18 L38 18 C32 25 18 28 4 28 C30 18 42 0 38 -26 Z" fill="#D36A33"/>
+  <path id="StripesTop" d="M-12 -35 L-9 -24 M0 -36 L0 -21 M12 -35 L9 -24" fill="none" stroke="#C9592A" stroke-width="6"/>
+  <path id="Eyes" d="M-32 -11 A12 11 0 1 0 -9 -3 Z M32 -11 A12 11 0 1 1 9 -3 Z" fill="#EFF59B"/>
+  <path id="Pupils" d="M-24 -9 A5 9 0 1 0 -15 -6 Z M24 -9 A5 9 0 1 1 15 -6 Z" fill="#2E1740"/>
+  <path id="Brows" d="M-33 -11 L-9 -3 M33 -11 L9 -3" fill="none" stroke="#4A2352" stroke-width="6"/>
+  <path id="Muzzle" d="M0 3 C-9 -2 -25 4 -26 15 C-26 26 -10 28.500 0 28 C10 28.500 26 26 26 15 C25 4 9 -2 0 3 Z" fill="#FFF1DA"/>
+  <path id="Mouth" d="M-10 21 C-8 13 -1 13 0 15 C1 13 8 13 10 21" fill="none" stroke="#4A2352" stroke-width="4.500"/>
+  <path id="Nose" d="M-6 4 C-4 2 4 2 6 4 C5 8 2 11 0 11 C-2 11 -5 8 -6 4 Z" fill="#E2536F"/>
+ </g>
+</g>
+</svg>
